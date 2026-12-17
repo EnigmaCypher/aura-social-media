@@ -120,3 +120,21 @@ client/
 
 The project presentation (18 slides with speaker notes) is in
 [docs/Aura - Presentation.pptx](docs/Aura%20-%20Presentation.pptx).
+
+## Use it on your phone
+
+Aura works in any phone browser and can be installed like an app:
+
+- **Android (Chrome):** open the site, tap the menu (three dots), then **Install app** or **Add to Home screen**.
+- **iPhone (Safari):** open the site, tap **Share**, then **Add to Home Screen**.
+
+It then opens full screen with its own icon.
+
+## Deploy on Render
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/EnigmaCypher/aura-social-media)
+
+The included `render.yaml` sets everything up: build, start command, Node version, a random
+session secret and HTTPS cookies. On Render's free plan the server sleeps after 15 minutes
+without visitors (the first visit then takes about a minute), and the database resets to the
+demo data whenever the server restarts or redeploys.

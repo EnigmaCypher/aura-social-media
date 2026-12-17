@@ -6,6 +6,12 @@
     <meta name="description" content="Aura — share moments, follow friends and chat in real time." />
     <meta name="theme-color" content="#0b0a14" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Aura" />
     <title>Aura</title>
     <script>
       // Apply the saved theme before first paint to avoid a flash.
@@ -23,5 +29,10 @@
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
+    <script>
+      if ('serviceWorker' in navigator && location.hostname !== 'localhost') {
+        addEventListener('load', function () { navigator.serviceWorker.register('/sw.js'); });
+      }
+    </script>
   </body>
 </html>
