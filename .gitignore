@@ -1,0 +1,18 @@
+node_modules/
+dist/
+data/
+*.log
+.DS_Store
+Thumbs.db
+
+# Local editor and assistant settings
+.claude/
+.env
+.env.*
+
+# Full-size screenshot originals (compressed copies live in docs/screenshots/jpg)
+docs/screenshots/*.png
+
+# Report files carry the author's name; kept local
+docs/Aura - Project Report.docx
+docs/Aura - Project Report.pdf
